@@ -1,0 +1,227 @@
+[
+  {
+    "id": "personality",
+    "index": 1,
+    "eyebrow": "01 — Personality",
+    "title": "Your brand walks into a room.",
+    "highlight": "What happens?",
+    "options": [
+      {
+        "id": "calm",
+        "label": "People feel calm.",
+        "sub": "Confident, not loud.",
+        "texture": "glass",
+        "vibe": "calm",
+        "voice": "chordWarm",
+        "tone": 220
+      },
+      {
+        "id": "bold",
+        "label": "It owns the room.",
+        "sub": "Bold, direct, impossible to ignore.",
+        "texture": "metal",
+        "vibe": "bold",
+        "voice": "snapLow",
+        "tone": 110
+      },
+      {
+        "id": "curious",
+        "label": "It sparks curiosity.",
+        "sub": "People lean in to understand more.",
+        "texture": "concrete",
+        "vibe": "playful",
+        "voice": "arpUp",
+        "tone": 392
+      },
+      {
+        "id": "warm",
+        "label": "It feels warm and human.",
+        "sub": "Instantly relatable.",
+        "texture": "fabric",
+        "vibe": "premium",
+        "voice": "chordWarm",
+        "tone": 196
+      }
+    ]
+  },
+  {
+    "id": "material",
+    "index": 2,
+    "eyebrow": "02 — Texture",
+    "title": "If your brand was a",
+    "highlight": "material…",
+    "options": [
+      {
+        "id": "glass",
+        "label": "Frosted glass",
+        "sub": "Clean, modern, intelligent.",
+        "texture": "glass",
+        "vibe": "calm",
+        "voice": "glass",
+        "tone": 1320
+      },
+      {
+        "id": "concrete",
+        "label": "Raw concrete",
+        "sub": "Grounded, strong, real.",
+        "texture": "concrete",
+        "vibe": "bold",
+        "voice": "concrete",
+        "tone": 90
+      },
+      {
+        "id": "fabric",
+        "label": "Soft fabric",
+        "sub": "Human, warm, approachable.",
+        "texture": "fabric",
+        "vibe": "premium",
+        "voice": "fabric",
+        "tone": 220
+      },
+      {
+        "id": "metal",
+        "label": "Polished metal",
+        "sub": "Premium, sharp, futuristic.",
+        "texture": "metal",
+        "vibe": "premium",
+        "voice": "metal",
+        "tone": 440
+      }
+    ]
+  },
+  {
+    "id": "motion",
+    "index": 3,
+    "eyebrow": "03 — Motion",
+    "title": "Your brand moves",
+    "highlight": "like…",
+    "options": [
+      {
+        "id": "smooth",
+        "label": "Smooth and slow",
+        "sub": "Elegant transitions.",
+        "texture": "glass",
+        "vibe": "calm",
+        "voice": "sineSlide",
+        "tone": 330
+      },
+      {
+        "id": "sharp",
+        "label": "Sharp and fast",
+        "sub": "Snappy, responsive.",
+        "texture": "metal",
+        "vibe": "bold",
+        "voice": "snapHigh",
+        "tone": 880
+      },
+      {
+        "id": "playful",
+        "label": "Playful and dynamic",
+        "sub": "Unexpected movements.",
+        "texture": "fabric",
+        "vibe": "playful",
+        "voice": "arpBounce",
+        "tone": 440
+      },
+      {
+        "id": "still",
+        "label": "Minimal and still",
+        "sub": "Almost no motion.",
+        "texture": "concrete",
+        "vibe": "premium",
+        "voice": "sineSustain",
+        "tone": 196
+      }
+    ]
+  },
+  {
+    "id": "color",
+    "index": 4,
+    "eyebrow": "04 — Color energy",
+    "title": "Pick your",
+    "highlight": "color energy.",
+    "options": [
+      {
+        "id": "neutrals",
+        "label": "Soft neutrals",
+        "sub": "White, beige, calm tones.",
+        "texture": "neutral",
+        "vibe": "calm",
+        "voice": "chordWarm",
+        "tone": 196
+      },
+      {
+        "id": "contrast",
+        "label": "Deep contrast",
+        "sub": "Black, bold, decisive.",
+        "texture": "contrast",
+        "vibe": "bold",
+        "voice": "octaveHit",
+        "tone": 110
+      },
+      {
+        "id": "vibrant",
+        "label": "Vibrant and playful",
+        "sub": "Bright, energetic palette.",
+        "texture": "vibrant",
+        "vibe": "playful",
+        "voice": "arpBright",
+        "tone": 523
+      },
+      {
+        "id": "tech",
+        "label": "Cool tech",
+        "sub": "Blues, purples, futuristic.",
+        "texture": "tech",
+        "vibe": "premium",
+        "voice": "techBleep",
+        "tone": 440
+      }
+    ]
+  },
+  {
+    "id": "promise",
+    "index": 5,
+    "eyebrow": "05 — Promise",
+    "title": "After experiencing your brand,",
+    "highlight": "people say…",
+    "options": [
+      {
+        "id": "premium",
+        "label": "“This feels premium.”",
+        "sub": "Crafted, considered, rare.",
+        "texture": "metal",
+        "vibe": "premium",
+        "voice": "chordRich",
+        "tone": 220
+      },
+      {
+        "id": "different",
+        "label": "“This is different.”",
+        "sub": "Not like the rest of the category.",
+        "texture": "vibrant",
+        "vibe": "bold",
+        "voice": "tritone",
+        "tone": 277
+      },
+      {
+        "id": "easy",
+        "label": "“This is easy and clear.”",
+        "sub": "Simple, immediate, obvious.",
+        "texture": "glass",
+        "vibe": "calm",
+        "voice": "chordMajor",
+        "tone": 261.63
+      },
+      {
+        "id": "future",
+        "label": "“This feels like the future.”",
+        "sub": "Ahead of the curve.",
+        "texture": "tech",
+        "vibe": "premium",
+        "voice": "techBend",
+        "tone": 330
+      }
+    ]
+  }
+]
